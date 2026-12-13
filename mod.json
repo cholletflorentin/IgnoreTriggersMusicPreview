@@ -1,0 +1,24 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "local.ignore-triggers-music-preview",
+  "name": "Ignore Triggers Music Preview",
+  "version": "v1.0.0",
+  "developer": "Local Build",
+  "description": "Makes the editor music-preview playhead ignore trigger-based position mapping.",
+  "tags": [
+    "editor",
+    "music",
+    "utility"
+  ],
+  "settings": {
+    "ignore-triggers": {
+      "name": "Ignore All Triggers",
+      "description": "Ignore effect and speed triggers while the editor music preview is active. Playtests are not affected.",
+      "type": "bool",
+      "default": true
+    }
+  }
+}
